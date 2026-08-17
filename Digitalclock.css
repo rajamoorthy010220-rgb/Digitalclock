@@ -1,0 +1,125 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: rgb(7, 27, 27);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2{
+  text-align: center;
+  margin-top: 20px;
+  font-size: 32px;
+  color: rgb(146, 12, 7);
+}
+
+
+
+
+
+/* Common hand style */
+.hand{
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: translateX(-50%) rotate(0deg);
+  border-radius: 10px;
+  z-index: 5;
+}
+
+/* Hour hand */
+.hour-hand{
+  width: 8px;
+  height: 110px;
+  background: #083446;
+}
+
+/* Minute hand */
+.minute-hand{
+  width: 5px;
+  height: 160px;
+  background: #222;
+}
+
+/* Second hand */
+.second-hand{
+  width: 2px;
+  height: 190px;
+  background: red;
+}
+
+
+/* Clock Circle */
+
+.clock-dial{
+  width: 500px;
+  height: 500px;
+  border: 15px solid rgb(121, 15, 8);
+  border-radius: 50%;
+  margin-top: 40px;
+  position: relative;
+  background: rgb(235, 231, 231);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+}
+
+/* Center Point */
+
+.clock-point{
+  width: 20px;
+  height: 20px;
+  background: rgb(224, 96, 96);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* Common style for all numbers */
+.hour{
+  position: absolute;
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(12, 2, 1);
+}
+
+/* Number positions */
+
+.hour-12{ top: 20px; left: 50%; transform: translateX(-50%); }
+.hour-1 { top: 40px; right: 120px; }
+.hour-2 { top: 100px; right: 50px; }
+.hour-3 { top: 50%; right: 15px; transform: translateY(-50%); }
+.hour-4 { bottom: 110px; right: 50px; }
+.hour-5 { bottom: 40px; right: 120px; }
+.hour-6 { bottom: 15px; left: 50%; transform: translateX(-50%); }
+.hour-7 { bottom: 40px; left: 120px; }
+.hour-8 { bottom: 105px; left: 50px; }
+.hour-9 { top: 50%; left: 15px; transform: translateY(-50%); }
+.hour-10{ top: 105px; left: 50px; }
+.hour-11{ top: 40px; left: 120px; }
+
+
+/* Brand Name */
+
+.brand{
+  
+  position: absolute;
+  bottom: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 26px;
+  font-weight: bold;
+  color: rgb(19, 2, 1);
+
+}
